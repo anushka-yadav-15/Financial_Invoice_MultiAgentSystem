@@ -1,0 +1,2502 @@
+[
+  {
+    "case_id": "CASE-2001",
+    "split": "development",
+    "vendor_id": "VEND-1000",
+    "vendor_name": "Apex Cloud Services",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Hard negative: Rounding difference of $0.03 is within acceptable $0.05 tolerance.",
+    "purchase_order": {
+      "po_id": "PO-5000",
+      "vendor_id": "VEND-1000",
+      "valid": true,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 16.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.08,
+      "po_total": 4320.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6000",
+      "exists": true,
+      "po_id": "PO-5000",
+      "item_code": "IT-SRV-01",
+      "qty_received": 16.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8000",
+      "po_id": "PO-5000",
+      "vendor_id": "VEND-1000",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 16.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.08,
+      "tax_amount": 320.03,
+      "total": 4320.03,
+      "notes": "Standard processing for order under contract VEND-1000."
+    },
+    "payment": {
+      "payment_id": "PAY-7000",
+      "invoice_id": "INV-8000",
+      "amount_paid": 4320.03,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2002",
+    "split": "development",
+    "vendor_id": "VEND-1001",
+    "vendor_name": "BluePeak Logistics",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Hard negative: Rounding difference of $0.03 is within acceptable $0.05 tolerance.",
+    "purchase_order": {
+      "po_id": "PO-5001",
+      "vendor_id": "VEND-1001",
+      "valid": true,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 21.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.19,
+      "po_total": 2998.8
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6001",
+      "exists": true,
+      "po_id": "PO-5001",
+      "item_code": "IT-SRV-02",
+      "qty_received": 21.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8001",
+      "po_id": "PO-5001",
+      "vendor_id": "VEND-1001",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 21.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.19,
+      "tax_amount": 478.83,
+      "total": 2998.83,
+      "notes": "Standard processing for order under contract VEND-1001."
+    },
+    "payment": {
+      "payment_id": "PAY-7001",
+      "invoice_id": "INV-8001",
+      "amount_paid": 2998.83,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2003",
+    "split": "development",
+    "vendor_id": "VEND-1002",
+    "vendor_name": "Crestview Technologies",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Hard negative: Unit price increase of 1.5% allowed under Clause 4.2 raw material tolerance.",
+    "purchase_order": {
+      "po_id": "PO-5002",
+      "vendor_id": "VEND-1002",
+      "valid": true,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 22.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.18,
+      "po_total": 4672.8
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6002",
+      "exists": true,
+      "po_id": "PO-5002",
+      "item_code": "OFF-SUP-01",
+      "qty_received": 22.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8002",
+      "po_id": "PO-5002",
+      "vendor_id": "VEND-1002",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 22.0,
+      "unit_price": 182.7,
+      "tax_rate": 0.18,
+      "tax_amount": 723.49,
+      "total": 4742.89,
+      "notes": "Standard processing for order under contract VEND-1002."
+    },
+    "payment": {
+      "payment_id": "PAY-7002",
+      "invoice_id": "INV-8002",
+      "amount_paid": 4742.89,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2004",
+    "split": "development",
+    "vendor_id": "VEND-1003",
+    "vendor_name": "Delta Supplies Corp",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5003",
+      "vendor_id": "VEND-1003",
+      "valid": true,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 5.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.2,
+      "po_total": 2700.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6003",
+      "exists": true,
+      "po_id": "PO-5003",
+      "item_code": "OFF-SUP-02",
+      "qty_received": 5.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8003",
+      "po_id": "PO-5003",
+      "vendor_id": "VEND-1003",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 5.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.2,
+      "tax_amount": 450.0,
+      "total": 2700.0,
+      "notes": "Standard processing for order under contract VEND-1003."
+    },
+    "payment": {
+      "payment_id": "PAY-7003",
+      "invoice_id": "INV-8003",
+      "amount_paid": 2700.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2005",
+    "split": "development",
+    "vendor_id": "VEND-1004",
+    "vendor_name": "Epsilon Heavy Industries",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5004",
+      "vendor_id": "VEND-1004",
+      "valid": true,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 27.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.09,
+      "po_total": 9417.6
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6004",
+      "exists": true,
+      "po_id": "PO-5004",
+      "item_code": "LOG-SHP-01",
+      "qty_received": 27.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8004",
+      "po_id": "PO-5004",
+      "vendor_id": "VEND-1004",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 27.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.09,
+      "tax_amount": 777.6,
+      "total": 9417.6,
+      "notes": "Standard processing for order under contract VEND-1004."
+    },
+    "payment": {
+      "payment_id": "PAY-7004",
+      "invoice_id": "INV-8004",
+      "amount_paid": 9417.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2006",
+    "split": "development",
+    "vendor_id": "VEND-1005",
+    "vendor_name": "Falcon Security Solutions",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5005",
+      "vendor_id": "VEND-1005",
+      "valid": true,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 13.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "po_total": 8580.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6005",
+      "exists": true,
+      "po_id": "PO-5005",
+      "item_code": "RAW-STL-01",
+      "qty_received": 13.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8005",
+      "po_id": "PO-5005",
+      "vendor_id": "VEND-1005",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 13.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "tax_amount": 780.0,
+      "total": 8580.0,
+      "notes": "Standard processing for order under contract VEND-1005."
+    },
+    "payment": {
+      "payment_id": "PAY-7005",
+      "invoice_id": "INV-8005",
+      "amount_paid": 8580.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2007",
+    "split": "development",
+    "vendor_id": "VEND-1006",
+    "vendor_name": "Global Office Products",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5006",
+      "vendor_id": "VEND-1006",
+      "valid": true,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 12.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "po_total": 1101.6
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6006",
+      "exists": true,
+      "po_id": "PO-5006",
+      "item_code": "ELC-CBL-01",
+      "qty_received": 12.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8006",
+      "po_id": "PO-5006",
+      "vendor_id": "VEND-1006",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 12.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "tax_amount": 81.6,
+      "total": 1101.6,
+      "notes": "Standard processing for order under contract VEND-1006."
+    },
+    "payment": {
+      "payment_id": "PAY-7006",
+      "invoice_id": "INV-8006",
+      "amount_paid": 1101.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2008",
+    "split": "development",
+    "vendor_id": "VEND-1007",
+    "vendor_name": "Horizon Networks",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5007",
+      "vendor_id": "VEND-1007",
+      "valid": true,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 14.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.19,
+      "po_total": 24990.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6007",
+      "exists": true,
+      "po_id": "PO-5007",
+      "item_code": "SEC-LIC-01",
+      "qty_received": 14.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8007",
+      "po_id": "PO-5007",
+      "vendor_id": "VEND-1007",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 14.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.19,
+      "tax_amount": 3990.0,
+      "total": 24990.0,
+      "notes": "Standard processing for order under contract VEND-1007."
+    },
+    "payment": {
+      "payment_id": "PAY-7007",
+      "invoice_id": "INV-8007",
+      "amount_paid": 24990.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2009",
+    "split": "development",
+    "vendor_id": "VEND-1008",
+    "vendor_name": "Ironclad Metal Works",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5008",
+      "vendor_id": "VEND-1008",
+      "valid": true,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 7.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.18,
+      "po_total": 3304.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6008",
+      "exists": true,
+      "po_id": "PO-5008",
+      "item_code": "CLN-SVC-01",
+      "qty_received": 7.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8008",
+      "po_id": "PO-5008",
+      "vendor_id": "VEND-1008",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 7.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.18,
+      "tax_amount": 504.0,
+      "total": 3304.0,
+      "notes": "Standard processing for order under contract VEND-1008."
+    },
+    "payment": {
+      "payment_id": "PAY-7008",
+      "invoice_id": "INV-8008",
+      "amount_paid": 3304.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2010",
+    "split": "development",
+    "vendor_id": "VEND-1009",
+    "vendor_name": "Jupiter Software Labs",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5009",
+      "vendor_id": "VEND-1009",
+      "valid": true,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 17.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "po_total": 44880.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6009",
+      "exists": true,
+      "po_id": "PO-5009",
+      "item_code": "MKT-ADV-01",
+      "qty_received": 17.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8009",
+      "po_id": "PO-5009",
+      "vendor_id": "VEND-1009",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 17.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "tax_amount": 7480.0,
+      "total": 44880.0,
+      "notes": "Standard processing for order under contract VEND-1009."
+    },
+    "payment": {
+      "payment_id": "PAY-7009",
+      "invoice_id": "INV-8009",
+      "amount_paid": 44880.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2011",
+    "split": "development",
+    "vendor_id": "VEND-1010",
+    "vendor_name": "Keystone Facilities",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5010",
+      "vendor_id": "VEND-1010",
+      "valid": true,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 26.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.09,
+      "po_total": 7085.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6010",
+      "exists": true,
+      "po_id": "PO-5010",
+      "item_code": "IT-SRV-01",
+      "qty_received": 26.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8010",
+      "po_id": "PO-5010",
+      "vendor_id": "VEND-1010",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 26.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.09,
+      "tax_amount": 585.0,
+      "total": 7085.0,
+      "notes": "Standard processing for order under contract VEND-1010."
+    },
+    "payment": {
+      "payment_id": "PAY-7010",
+      "invoice_id": "INV-8010",
+      "amount_paid": 7085.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2012",
+    "split": "development",
+    "vendor_id": "VEND-1011",
+    "vendor_name": "Lighthouse Shipping",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5011",
+      "vendor_id": "VEND-1011",
+      "valid": true,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 28.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.1,
+      "po_total": 3696.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6011",
+      "exists": true,
+      "po_id": "PO-5011",
+      "item_code": "IT-SRV-02",
+      "qty_received": 28.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8011",
+      "po_id": "PO-5011",
+      "vendor_id": "VEND-1011",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 28.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.1,
+      "tax_amount": 336.0,
+      "total": 3696.0,
+      "notes": "Standard processing for order under contract VEND-1011."
+    },
+    "payment": {
+      "payment_id": "PAY-7011",
+      "invoice_id": "INV-8011",
+      "amount_paid": 3696.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2013",
+    "split": "development",
+    "vendor_id": "VEND-1012",
+    "vendor_name": "Meridian Electronics",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5012",
+      "vendor_id": "VEND-1012",
+      "valid": true,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 15.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.08,
+      "po_total": 2916.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6012",
+      "exists": true,
+      "po_id": "PO-5012",
+      "item_code": "OFF-SUP-01",
+      "qty_received": 15.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8012",
+      "po_id": "PO-5012",
+      "vendor_id": "VEND-1012",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 15.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.08,
+      "tax_amount": 216.0,
+      "total": 2916.0,
+      "notes": "Standard processing for order under contract VEND-1012."
+    },
+    "payment": {
+      "payment_id": "PAY-7012",
+      "invoice_id": "INV-8012",
+      "amount_paid": 2916.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2014",
+    "split": "development",
+    "vendor_id": "VEND-1013",
+    "vendor_name": "Nexus Media Agency",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5013",
+      "vendor_id": "VEND-1013",
+      "valid": true,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 7.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.19,
+      "po_total": 3748.5
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6013",
+      "exists": true,
+      "po_id": "PO-5013",
+      "item_code": "OFF-SUP-02",
+      "qty_received": 7.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8013",
+      "po_id": "PO-5013",
+      "vendor_id": "VEND-1013",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 7.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.19,
+      "tax_amount": 598.5,
+      "total": 3748.5,
+      "notes": "Standard processing for order under contract VEND-1013."
+    },
+    "payment": {
+      "payment_id": "PAY-7013",
+      "invoice_id": "INV-8013",
+      "amount_paid": 3748.5,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2015",
+    "split": "development",
+    "vendor_id": "VEND-1014",
+    "vendor_name": "OmniTech Hardware",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5014",
+      "vendor_id": "VEND-1014",
+      "valid": true,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 22.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.18,
+      "po_total": 8307.2
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6014",
+      "exists": true,
+      "po_id": "PO-5014",
+      "item_code": "LOG-SHP-01",
+      "qty_received": 22.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8014",
+      "po_id": "PO-5014",
+      "vendor_id": "VEND-1014",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 22.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.18,
+      "tax_amount": 1267.2,
+      "total": 8307.2,
+      "notes": "Standard processing for order under contract VEND-1014."
+    },
+    "payment": {
+      "payment_id": "PAY-7014",
+      "invoice_id": "INV-8014",
+      "amount_paid": 8307.2,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2016",
+    "split": "development",
+    "vendor_id": "VEND-1015",
+    "vendor_name": "Pacific Rim Logistics",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5015",
+      "vendor_id": "VEND-1015",
+      "valid": true,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 10.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.2,
+      "po_total": 7200.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6015",
+      "exists": true,
+      "po_id": "PO-5015",
+      "item_code": "RAW-STL-01",
+      "qty_received": 10.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8015",
+      "po_id": "PO-5015",
+      "vendor_id": "VEND-1015",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 10.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.2,
+      "tax_amount": 1200.0,
+      "total": 7200.0,
+      "notes": "Standard processing for order under contract VEND-1015."
+    },
+    "payment": {
+      "payment_id": "PAY-7015",
+      "invoice_id": "INV-8015",
+      "amount_paid": 7200.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2017",
+    "split": "development",
+    "vendor_id": "VEND-1016",
+    "vendor_name": "Quantum Data Systems",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5016",
+      "vendor_id": "VEND-1016",
+      "valid": true,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 20.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.09,
+      "po_total": 1853.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6016",
+      "exists": true,
+      "po_id": "PO-5016",
+      "item_code": "ELC-CBL-01",
+      "qty_received": 20.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8016",
+      "po_id": "PO-5016",
+      "vendor_id": "VEND-1016",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 20.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.09,
+      "tax_amount": 153.0,
+      "total": 1853.0,
+      "notes": "Standard processing for order under contract VEND-1016."
+    },
+    "payment": {
+      "payment_id": "PAY-7016",
+      "invoice_id": "INV-8016",
+      "amount_paid": 1853.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2018",
+    "split": "development",
+    "vendor_id": "VEND-1017",
+    "vendor_name": "Redwood Paper Co",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5017",
+      "vendor_id": "VEND-1017",
+      "valid": true,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 15.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.1,
+      "po_total": 24750.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6017",
+      "exists": true,
+      "po_id": "PO-5017",
+      "item_code": "SEC-LIC-01",
+      "qty_received": 15.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8017",
+      "po_id": "PO-5017",
+      "vendor_id": "VEND-1017",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 15.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.1,
+      "tax_amount": 2250.0,
+      "total": 24750.0,
+      "notes": "Standard processing for order under contract VEND-1017."
+    },
+    "payment": {
+      "payment_id": "PAY-7017",
+      "invoice_id": "INV-8017",
+      "amount_paid": 24750.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2019",
+    "split": "development",
+    "vendor_id": "VEND-1018",
+    "vendor_name": "Summit Telecom",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5018",
+      "vendor_id": "VEND-1018",
+      "valid": true,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 16.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.08,
+      "po_total": 6912.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6018",
+      "exists": true,
+      "po_id": "PO-5018",
+      "item_code": "CLN-SVC-01",
+      "qty_received": 16.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8018",
+      "po_id": "PO-5018",
+      "vendor_id": "VEND-1018",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 16.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.08,
+      "tax_amount": 512.0,
+      "total": 6912.0,
+      "notes": "Standard processing for order under contract VEND-1018."
+    },
+    "payment": {
+      "payment_id": "PAY-7018",
+      "invoice_id": "INV-8018",
+      "amount_paid": 6912.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2020",
+    "split": "development",
+    "vendor_id": "VEND-1019",
+    "vendor_name": "Titan Machinery",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5019",
+      "vendor_id": "VEND-1019",
+      "valid": true,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 11.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.19,
+      "po_total": 28798.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6019",
+      "exists": true,
+      "po_id": "PO-5019",
+      "item_code": "MKT-ADV-01",
+      "qty_received": 11.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8019",
+      "po_id": "PO-5019",
+      "vendor_id": "VEND-1019",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 11.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.19,
+      "tax_amount": 4598.0,
+      "total": 28798.0,
+      "notes": "Standard processing for order under contract VEND-1019."
+    },
+    "payment": {
+      "payment_id": "PAY-7019",
+      "invoice_id": "INV-8019",
+      "amount_paid": 28798.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2021",
+    "split": "development",
+    "vendor_id": "VEND-1020",
+    "vendor_name": "UltraClean Services",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5020",
+      "vendor_id": "VEND-1020",
+      "valid": true,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 23.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.18,
+      "po_total": 6785.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6020",
+      "exists": true,
+      "po_id": "PO-5020",
+      "item_code": "IT-SRV-01",
+      "qty_received": 23.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8020",
+      "po_id": "PO-5020",
+      "vendor_id": "VEND-1020",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 23.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.18,
+      "tax_amount": 1035.0,
+      "total": 6785.0,
+      "notes": "Standard processing for order under contract VEND-1020."
+    },
+    "payment": {
+      "payment_id": "PAY-7020",
+      "invoice_id": "INV-8020",
+      "amount_paid": 6785.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2022",
+    "split": "development",
+    "vendor_id": "VEND-1021",
+    "vendor_name": "Vanguard Cybersecurity",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5021",
+      "vendor_id": "VEND-1021",
+      "valid": true,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 13.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.2,
+      "po_total": 1872.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6021",
+      "exists": true,
+      "po_id": "PO-5021",
+      "item_code": "IT-SRV-02",
+      "qty_received": 13.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8021",
+      "po_id": "PO-5021",
+      "vendor_id": "VEND-1021",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 13.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.2,
+      "tax_amount": 312.0,
+      "total": 1872.0,
+      "notes": "Standard processing for order under contract VEND-1021."
+    },
+    "payment": {
+      "payment_id": "PAY-7021",
+      "invoice_id": "INV-8021",
+      "amount_paid": 1872.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2023",
+    "split": "development",
+    "vendor_id": "VEND-1022",
+    "vendor_name": "Western Steel Works",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5022",
+      "vendor_id": "VEND-1022",
+      "valid": true,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 10.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.09,
+      "po_total": 1962.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6022",
+      "exists": true,
+      "po_id": "PO-5022",
+      "item_code": "OFF-SUP-01",
+      "qty_received": 10.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8022",
+      "po_id": "PO-5022",
+      "vendor_id": "VEND-1022",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 10.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.09,
+      "tax_amount": 162.0,
+      "total": 1962.0,
+      "notes": "Standard processing for order under contract VEND-1022."
+    },
+    "payment": {
+      "payment_id": "PAY-7022",
+      "invoice_id": "INV-8022",
+      "amount_paid": 1962.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2024",
+    "split": "development",
+    "vendor_id": "VEND-1023",
+    "vendor_name": "Xenon Cloud Hosting",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5023",
+      "vendor_id": "VEND-1023",
+      "valid": true,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 28.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.1,
+      "po_total": 13860.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6023",
+      "exists": true,
+      "po_id": "PO-5023",
+      "item_code": "OFF-SUP-02",
+      "qty_received": 28.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8023",
+      "po_id": "PO-5023",
+      "vendor_id": "VEND-1023",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 28.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.1,
+      "tax_amount": 1260.0,
+      "total": 13860.0,
+      "notes": "Standard processing for order under contract VEND-1023."
+    },
+    "payment": {
+      "payment_id": "PAY-7023",
+      "invoice_id": "INV-8023",
+      "amount_paid": 13860.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2025",
+    "split": "development",
+    "vendor_id": "VEND-1024",
+    "vendor_name": "Yellowstone Industrial",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": false,
+    "discrepancy_type": "CLEAN_OR_HARD_NEGATIVE",
+    "evidence_note": "Clean match across all 4 documents.",
+    "purchase_order": {
+      "po_id": "PO-5024",
+      "vendor_id": "VEND-1024",
+      "valid": true,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 26.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.08,
+      "po_total": 8985.6
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6024",
+      "exists": true,
+      "po_id": "PO-5024",
+      "item_code": "LOG-SHP-01",
+      "qty_received": 26.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8024",
+      "po_id": "PO-5024",
+      "vendor_id": "VEND-1024",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 26.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.08,
+      "tax_amount": 665.6,
+      "total": 8985.6,
+      "notes": "Standard processing for order under contract VEND-1024."
+    },
+    "payment": {
+      "payment_id": "PAY-7024",
+      "invoice_id": "INV-8024",
+      "amount_paid": 8985.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2026",
+    "split": "development",
+    "vendor_id": "VEND-1025",
+    "vendor_name": "Zenith Office Automation",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "QUANTITY_VARIANCE",
+    "evidence_note": "Invoice quantity (16.0) exceeds GRN received quantity (11.0).",
+    "purchase_order": {
+      "po_id": "PO-5025",
+      "vendor_id": "VEND-1025",
+      "valid": true,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 11.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.19,
+      "po_total": 7854.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6025",
+      "exists": true,
+      "po_id": "PO-5025",
+      "item_code": "RAW-STL-01",
+      "qty_received": 11.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8025",
+      "po_id": "PO-5025",
+      "vendor_id": "VEND-1025",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 16.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.19,
+      "tax_amount": 1824.0,
+      "total": 11424.0,
+      "notes": "Standard processing for order under contract VEND-1025."
+    },
+    "payment": {
+      "payment_id": "PAY-7025",
+      "invoice_id": "INV-8025",
+      "amount_paid": 11424.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2027",
+    "split": "development",
+    "vendor_id": "VEND-1026",
+    "vendor_name": "Alpha Freight Direct",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "UNIT_PRICE_VARIANCE",
+    "evidence_note": "Invoice unit price (106.25) exceeds PO price (85.0) beyond contract 2.0% threshold.",
+    "purchase_order": {
+      "po_id": "PO-5026",
+      "vendor_id": "VEND-1026",
+      "valid": true,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 20.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.18,
+      "po_total": 2006.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6026",
+      "exists": true,
+      "po_id": "PO-5026",
+      "item_code": "ELC-CBL-01",
+      "qty_received": 20.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8026",
+      "po_id": "PO-5026",
+      "vendor_id": "VEND-1026",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 20.0,
+      "unit_price": 106.25,
+      "tax_rate": 0.18,
+      "tax_amount": 382.5,
+      "total": 2507.5,
+      "notes": "Standard processing for order under contract VEND-1026."
+    },
+    "payment": {
+      "payment_id": "PAY-7026",
+      "invoice_id": "INV-8026",
+      "amount_paid": 2507.5,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2028",
+    "split": "development",
+    "vendor_id": "VEND-1027",
+    "vendor_name": "Beta Consulting Group",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "TAX_ERROR",
+    "evidence_note": "Invoice tax rate (30.000000000000004%) does not match jurisdiction standard (20.0%).",
+    "purchase_order": {
+      "po_id": "PO-5027",
+      "vendor_id": "VEND-1027",
+      "valid": true,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 28.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.2,
+      "po_total": 50400.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6027",
+      "exists": true,
+      "po_id": "PO-5027",
+      "item_code": "SEC-LIC-01",
+      "qty_received": 28.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8027",
+      "po_id": "PO-5027",
+      "vendor_id": "VEND-1027",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 28.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.30000000000000004,
+      "tax_amount": 12600.0,
+      "total": 54600.0,
+      "notes": "Standard processing for order under contract VEND-1027."
+    },
+    "payment": {
+      "payment_id": "PAY-7027",
+      "invoice_id": "INV-8027",
+      "amount_paid": 54600.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2029",
+    "split": "development",
+    "vendor_id": "VEND-1028",
+    "vendor_name": "Gamma Raw Materials",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "DUPLICATE_INVOICE",
+    "evidence_note": "Duplicate invoice detected: matching invoice ID INV-8028 already exists in payment ledger.",
+    "purchase_order": {
+      "po_id": "PO-5028",
+      "vendor_id": "VEND-1028",
+      "valid": true,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 11.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.09,
+      "po_total": 4796.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6028",
+      "exists": true,
+      "po_id": "PO-5028",
+      "item_code": "CLN-SVC-01",
+      "qty_received": 11.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8028",
+      "po_id": "PO-5028",
+      "vendor_id": "VEND-1028",
+      "is_duplicate": true,
+      "line_no": 1,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 11.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.09,
+      "tax_amount": 396.0,
+      "total": 4796.0,
+      "notes": "Standard processing for order under contract VEND-1028."
+    },
+    "payment": {
+      "payment_id": "PAY-7028",
+      "invoice_id": "INV-8028",
+      "amount_paid": 4796.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2030",
+    "split": "development",
+    "vendor_id": "VEND-1029",
+    "vendor_name": "Sigma Power Systems",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "MISSING_GRN",
+    "evidence_note": "Missing GRN: No goods receipt record exists for PO PO-5029.",
+    "purchase_order": {
+      "po_id": "PO-5029",
+      "vendor_id": "VEND-1029",
+      "valid": true,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 12.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.1,
+      "po_total": 29040.0
+    },
+    "goods_receipt": {
+      "grn_id": null,
+      "exists": false,
+      "po_id": "PO-5029",
+      "item_code": "MKT-ADV-01",
+      "qty_received": 0.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8029",
+      "po_id": "PO-5029",
+      "vendor_id": "VEND-1029",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 12.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.1,
+      "tax_amount": 2640.0,
+      "total": 29040.0,
+      "notes": "Standard processing for order under contract VEND-1029."
+    },
+    "payment": {
+      "payment_id": "PAY-7029",
+      "invoice_id": "INV-8029",
+      "amount_paid": 29040.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2031",
+    "split": "development",
+    "vendor_id": "VEND-1030",
+    "vendor_name": "Omega Facilities Inc",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "PAYMENT_MISMATCH",
+    "evidence_note": "Payment record amount (5292.0) differs from invoice total (7560.0).",
+    "purchase_order": {
+      "po_id": "PO-5030",
+      "vendor_id": "VEND-1030",
+      "valid": true,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 28.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.08,
+      "po_total": 7560.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6030",
+      "exists": true,
+      "po_id": "PO-5030",
+      "item_code": "IT-SRV-01",
+      "qty_received": 28.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8030",
+      "po_id": "PO-5030",
+      "vendor_id": "VEND-1030",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 28.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.08,
+      "tax_amount": 560.0,
+      "total": 7560.0,
+      "notes": "Standard processing for order under contract VEND-1030."
+    },
+    "payment": {
+      "payment_id": "PAY-7030",
+      "invoice_id": "INV-8030",
+      "amount_paid": 5292.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2032",
+    "split": "development",
+    "vendor_id": "VEND-1031",
+    "vendor_name": "Prism Digital Marketing",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "WRONG_OR_MISSING_PO",
+    "evidence_note": "PO PO-INVALID-9999 does not exist in ERP master records.",
+    "purchase_order": {
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1031",
+      "valid": false,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 12.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.19,
+      "po_total": 1713.6
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6031",
+      "exists": true,
+      "po_id": "PO-INVALID-9999",
+      "item_code": "IT-SRV-02",
+      "qty_received": 12.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8031",
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1031",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 12.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.19,
+      "tax_amount": 273.6,
+      "total": 1713.6,
+      "notes": "Standard processing for order under contract VEND-1031."
+    },
+    "payment": {
+      "payment_id": "PAY-7031",
+      "invoice_id": "INV-8031",
+      "amount_paid": 1713.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2033",
+    "split": "development",
+    "vendor_id": "VEND-1032",
+    "vendor_name": "Starlight Software",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "QUANTITY_VARIANCE",
+    "evidence_note": "Invoice quantity (18.0) exceeds GRN received quantity (13.0).",
+    "purchase_order": {
+      "po_id": "PO-5032",
+      "vendor_id": "VEND-1032",
+      "valid": true,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 13.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.18,
+      "po_total": 2761.2
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6032",
+      "exists": true,
+      "po_id": "PO-5032",
+      "item_code": "OFF-SUP-01",
+      "qty_received": 13.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8032",
+      "po_id": "PO-5032",
+      "vendor_id": "VEND-1032",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 18.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.18,
+      "tax_amount": 583.2,
+      "total": 3823.2,
+      "notes": "Standard processing for order under contract VEND-1032."
+    },
+    "payment": {
+      "payment_id": "PAY-7032",
+      "invoice_id": "INV-8032",
+      "amount_paid": 3823.2,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2034",
+    "split": "development",
+    "vendor_id": "VEND-1033",
+    "vendor_name": "Borealis Energy",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "UNIT_PRICE_VARIANCE",
+    "evidence_note": "Invoice unit price (562.5) exceeds PO price (450.0) beyond contract 2.0% threshold.",
+    "purchase_order": {
+      "po_id": "PO-5033",
+      "vendor_id": "VEND-1033",
+      "valid": true,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 11.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.2,
+      "po_total": 5940.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6033",
+      "exists": true,
+      "po_id": "PO-5033",
+      "item_code": "OFF-SUP-02",
+      "qty_received": 11.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8033",
+      "po_id": "PO-5033",
+      "vendor_id": "VEND-1033",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 11.0,
+      "unit_price": 562.5,
+      "tax_rate": 0.2,
+      "tax_amount": 1237.5,
+      "total": 7425.0,
+      "notes": "Standard processing for order under contract VEND-1033."
+    },
+    "payment": {
+      "payment_id": "PAY-7033",
+      "invoice_id": "INV-8033",
+      "amount_paid": 7425.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2035",
+    "split": "development",
+    "vendor_id": "VEND-1034",
+    "vendor_name": "Cascade Component Supply",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "TAX_ERROR",
+    "evidence_note": "Invoice tax rate (19.0%) does not match jurisdiction standard (9.0%).",
+    "purchase_order": {
+      "po_id": "PO-5034",
+      "vendor_id": "VEND-1034",
+      "valid": true,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 12.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.09,
+      "po_total": 4185.6
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6034",
+      "exists": true,
+      "po_id": "PO-5034",
+      "item_code": "LOG-SHP-01",
+      "qty_received": 12.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8034",
+      "po_id": "PO-5034",
+      "vendor_id": "VEND-1034",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 12.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.19,
+      "tax_amount": 729.6,
+      "total": 4569.6,
+      "notes": "Standard processing for order under contract VEND-1034."
+    },
+    "payment": {
+      "payment_id": "PAY-7034",
+      "invoice_id": "INV-8034",
+      "amount_paid": 4569.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2036",
+    "split": "development",
+    "vendor_id": "VEND-1035",
+    "vendor_name": "Frontier Data Corp",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "DUPLICATE_INVOICE",
+    "evidence_note": "Duplicate invoice detected: matching invoice ID INV-8035 already exists in payment ledger.",
+    "purchase_order": {
+      "po_id": "PO-5035",
+      "vendor_id": "VEND-1035",
+      "valid": true,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 11.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "po_total": 7260.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6035",
+      "exists": true,
+      "po_id": "PO-5035",
+      "item_code": "RAW-STL-01",
+      "qty_received": 11.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8035",
+      "po_id": "PO-5035",
+      "vendor_id": "VEND-1035",
+      "is_duplicate": true,
+      "line_no": 1,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 11.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "tax_amount": 660.0,
+      "total": 7260.0,
+      "notes": "Standard processing for order under contract VEND-1035."
+    },
+    "payment": {
+      "payment_id": "PAY-7035",
+      "invoice_id": "INV-8035",
+      "amount_paid": 7260.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2037",
+    "split": "development",
+    "vendor_id": "VEND-1036",
+    "vendor_name": "Pinnacle Manufacturing",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "MISSING_GRN",
+    "evidence_note": "Missing GRN: No goods receipt record exists for PO PO-5036.",
+    "purchase_order": {
+      "po_id": "PO-5036",
+      "vendor_id": "VEND-1036",
+      "valid": true,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 12.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "po_total": 1101.6
+    },
+    "goods_receipt": {
+      "grn_id": null,
+      "exists": false,
+      "po_id": "PO-5036",
+      "item_code": "ELC-CBL-01",
+      "qty_received": 0.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8036",
+      "po_id": "PO-5036",
+      "vendor_id": "VEND-1036",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 12.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "tax_amount": 81.6,
+      "total": 1101.6,
+      "notes": "Standard processing for order under contract VEND-1036."
+    },
+    "payment": {
+      "payment_id": "PAY-7036",
+      "invoice_id": "INV-8036",
+      "amount_paid": 1101.6,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2038",
+    "split": "development",
+    "vendor_id": "VEND-1037",
+    "vendor_name": "Aegis Network Security",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "PAYMENT_MISMATCH",
+    "evidence_note": "Payment record amount (29988.0) differs from invoice total (42840.0).",
+    "purchase_order": {
+      "po_id": "PO-5037",
+      "vendor_id": "VEND-1037",
+      "valid": true,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 24.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.19,
+      "po_total": 42840.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6037",
+      "exists": true,
+      "po_id": "PO-5037",
+      "item_code": "SEC-LIC-01",
+      "qty_received": 24.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8037",
+      "po_id": "PO-5037",
+      "vendor_id": "VEND-1037",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 24.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.19,
+      "tax_amount": 6840.0,
+      "total": 42840.0,
+      "notes": "Standard processing for order under contract VEND-1037."
+    },
+    "payment": {
+      "payment_id": "PAY-7037",
+      "invoice_id": "INV-8037",
+      "amount_paid": 29988.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2039",
+    "split": "development",
+    "vendor_id": "VEND-1038",
+    "vendor_name": "Vortex Distribution",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "WRONG_OR_MISSING_PO",
+    "evidence_note": "PO PO-INVALID-9999 does not exist in ERP master records.",
+    "purchase_order": {
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1038",
+      "valid": false,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 16.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.18,
+      "po_total": 7552.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6038",
+      "exists": true,
+      "po_id": "PO-INVALID-9999",
+      "item_code": "CLN-SVC-01",
+      "qty_received": 16.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8038",
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1038",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 16.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.18,
+      "tax_amount": 1152.0,
+      "total": 7552.0,
+      "notes": "Standard processing for order under contract VEND-1038."
+    },
+    "payment": {
+      "payment_id": "PAY-7038",
+      "invoice_id": "INV-8038",
+      "amount_paid": 7552.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2040",
+    "split": "development",
+    "vendor_id": "VEND-1039",
+    "vendor_name": "Solstice Enterprise Ltd",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "QUANTITY_VARIANCE",
+    "evidence_note": "Invoice quantity (14.0) exceeds GRN received quantity (9.0).",
+    "purchase_order": {
+      "po_id": "PO-5039",
+      "vendor_id": "VEND-1039",
+      "valid": true,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 9.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "po_total": 23760.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6039",
+      "exists": true,
+      "po_id": "PO-5039",
+      "item_code": "MKT-ADV-01",
+      "qty_received": 9.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8039",
+      "po_id": "PO-5039",
+      "vendor_id": "VEND-1039",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 14.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "tax_amount": 6160.0,
+      "total": 36960.0,
+      "notes": "Standard processing for order under contract VEND-1039."
+    },
+    "payment": {
+      "payment_id": "PAY-7039",
+      "invoice_id": "INV-8039",
+      "amount_paid": 36960.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2041",
+    "split": "held_out",
+    "vendor_id": "VEND-1000",
+    "vendor_name": "Apex Cloud Services",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "UNIT_PRICE_VARIANCE",
+    "evidence_note": "Invoice unit price (312.5) exceeds PO price (250.0) beyond contract 2.0% threshold.",
+    "purchase_order": {
+      "po_id": "PO-5040",
+      "vendor_id": "VEND-1000",
+      "valid": true,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 29.0,
+      "unit_price": 250.0,
+      "tax_rate": 0.08,
+      "po_total": 7830.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6040",
+      "exists": true,
+      "po_id": "PO-5040",
+      "item_code": "IT-SRV-01",
+      "qty_received": 29.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8040",
+      "po_id": "PO-5040",
+      "vendor_id": "VEND-1000",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-01",
+      "description": "Cloud Compute Nodes (100h)",
+      "qty": 29.0,
+      "unit_price": 312.5,
+      "tax_rate": 0.08,
+      "tax_amount": 725.0,
+      "total": 9787.5,
+      "notes": "Standard processing for order under contract VEND-1000."
+    },
+    "payment": {
+      "payment_id": "PAY-7040",
+      "invoice_id": "INV-8040",
+      "amount_paid": 9787.5,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2042",
+    "split": "held_out",
+    "vendor_id": "VEND-1001",
+    "vendor_name": "BluePeak Logistics",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "TAX_ERROR",
+    "evidence_note": "Invoice tax rate (29.000000000000004%) does not match jurisdiction standard (19.0%).",
+    "purchase_order": {
+      "po_id": "PO-5041",
+      "vendor_id": "VEND-1001",
+      "valid": true,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 8.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.19,
+      "po_total": 1142.4
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6041",
+      "exists": true,
+      "po_id": "PO-5041",
+      "item_code": "IT-SRV-02",
+      "qty_received": 8.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8041",
+      "po_id": "PO-5041",
+      "vendor_id": "VEND-1001",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "IT-SRV-02",
+      "description": "Database Storage (TB/mo)",
+      "qty": 8.0,
+      "unit_price": 120.0,
+      "tax_rate": 0.29000000000000004,
+      "tax_amount": 278.4,
+      "total": 1238.4,
+      "notes": "Standard processing for order under contract VEND-1001."
+    },
+    "payment": {
+      "payment_id": "PAY-7041",
+      "invoice_id": "INV-8041",
+      "amount_paid": 1238.4,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2043",
+    "split": "held_out",
+    "vendor_id": "VEND-1002",
+    "vendor_name": "Crestview Technologies",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "DUPLICATE_INVOICE",
+    "evidence_note": "Duplicate invoice detected: matching invoice ID INV-8042 already exists in payment ledger.",
+    "purchase_order": {
+      "po_id": "PO-5042",
+      "vendor_id": "VEND-1002",
+      "valid": true,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 8.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.18,
+      "po_total": 1699.2
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6042",
+      "exists": true,
+      "po_id": "PO-5042",
+      "item_code": "OFF-SUP-01",
+      "qty_received": 8.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8042",
+      "po_id": "PO-5042",
+      "vendor_id": "VEND-1002",
+      "is_duplicate": true,
+      "line_no": 1,
+      "item_code": "OFF-SUP-01",
+      "description": "Ergonomic Desk Chairs",
+      "qty": 8.0,
+      "unit_price": 180.0,
+      "tax_rate": 0.18,
+      "tax_amount": 259.2,
+      "total": 1699.2,
+      "notes": "Standard processing for order under contract VEND-1002."
+    },
+    "payment": {
+      "payment_id": "PAY-7042",
+      "invoice_id": "INV-8042",
+      "amount_paid": 1699.2,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2044",
+    "split": "held_out",
+    "vendor_id": "VEND-1003",
+    "vendor_name": "Delta Supplies Corp",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "MISSING_GRN",
+    "evidence_note": "Missing GRN: No goods receipt record exists for PO PO-5043.",
+    "purchase_order": {
+      "po_id": "PO-5043",
+      "vendor_id": "VEND-1003",
+      "valid": true,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 7.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.2,
+      "po_total": 3780.0
+    },
+    "goods_receipt": {
+      "grn_id": null,
+      "exists": false,
+      "po_id": "PO-5043",
+      "item_code": "OFF-SUP-02",
+      "qty_received": 0.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8043",
+      "po_id": "PO-5043",
+      "vendor_id": "VEND-1003",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "OFF-SUP-02",
+      "description": "Standing Desks Dual Motor",
+      "qty": 7.0,
+      "unit_price": 450.0,
+      "tax_rate": 0.2,
+      "tax_amount": 630.0,
+      "total": 3780.0,
+      "notes": "Standard processing for order under contract VEND-1003."
+    },
+    "payment": {
+      "payment_id": "PAY-7043",
+      "invoice_id": "INV-8043",
+      "amount_paid": 3780.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2045",
+    "split": "held_out",
+    "vendor_id": "VEND-1004",
+    "vendor_name": "Epsilon Heavy Industries",
+    "country": "SG",
+    "currency": "SGD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "PAYMENT_MISMATCH",
+    "evidence_note": "Payment record amount (6348.16) differs from invoice total (9068.8).",
+    "purchase_order": {
+      "po_id": "PO-5044",
+      "vendor_id": "VEND-1004",
+      "valid": true,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 26.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.09,
+      "po_total": 9068.8
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6044",
+      "exists": true,
+      "po_id": "PO-5044",
+      "item_code": "LOG-SHP-01",
+      "qty_received": 26.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8044",
+      "po_id": "PO-5044",
+      "vendor_id": "VEND-1004",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "LOG-SHP-01",
+      "description": "Freight Shipping Pallet",
+      "qty": 26.0,
+      "unit_price": 320.0,
+      "tax_rate": 0.09,
+      "tax_amount": 748.8,
+      "total": 9068.8,
+      "notes": "Standard processing for order under contract VEND-1004."
+    },
+    "payment": {
+      "payment_id": "PAY-7044",
+      "invoice_id": "INV-8044",
+      "amount_paid": 6348.16,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2046",
+    "split": "held_out",
+    "vendor_id": "VEND-1005",
+    "vendor_name": "Falcon Security Solutions",
+    "country": "JP",
+    "currency": "JPY",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "WRONG_OR_MISSING_PO",
+    "evidence_note": "PO PO-INVALID-9999 does not exist in ERP master records.",
+    "purchase_order": {
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1005",
+      "valid": false,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 26.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "po_total": 17160.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6045",
+      "exists": true,
+      "po_id": "PO-INVALID-9999",
+      "item_code": "RAW-STL-01",
+      "qty_received": 26.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8045",
+      "po_id": "PO-INVALID-9999",
+      "vendor_id": "VEND-1005",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "RAW-STL-01",
+      "description": "Structural Steel Rods (100kg)",
+      "qty": 26.0,
+      "unit_price": 600.0,
+      "tax_rate": 0.1,
+      "tax_amount": 1560.0,
+      "total": 17160.0,
+      "notes": "Standard processing for order under contract VEND-1005."
+    },
+    "payment": {
+      "payment_id": "PAY-7045",
+      "invoice_id": "INV-8045",
+      "amount_paid": 17160.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2047",
+    "split": "held_out",
+    "vendor_id": "VEND-1006",
+    "vendor_name": "Global Office Products",
+    "country": "US",
+    "currency": "USD",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "QUANTITY_VARIANCE",
+    "evidence_note": "Invoice quantity (25.0) exceeds GRN received quantity (20.0).",
+    "purchase_order": {
+      "po_id": "PO-5046",
+      "vendor_id": "VEND-1006",
+      "valid": true,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 20.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "po_total": 1836.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6046",
+      "exists": true,
+      "po_id": "PO-5046",
+      "item_code": "ELC-CBL-01",
+      "qty_received": 20.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8046",
+      "po_id": "PO-5046",
+      "vendor_id": "VEND-1006",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "ELC-CBL-01",
+      "description": "Cat6 Ethernet Spool (305m)",
+      "qty": 25.0,
+      "unit_price": 85.0,
+      "tax_rate": 0.08,
+      "tax_amount": 170.0,
+      "total": 2295.0,
+      "notes": "Standard processing for order under contract VEND-1006."
+    },
+    "payment": {
+      "payment_id": "PAY-7046",
+      "invoice_id": "INV-8046",
+      "amount_paid": 2295.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2048",
+    "split": "held_out",
+    "vendor_id": "VEND-1007",
+    "vendor_name": "Horizon Networks",
+    "country": "DE",
+    "currency": "EUR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "UNIT_PRICE_VARIANCE",
+    "evidence_note": "Invoice unit price (1875.0) exceeds PO price (1500.0) beyond contract 2.0% threshold.",
+    "purchase_order": {
+      "po_id": "PO-5047",
+      "vendor_id": "VEND-1007",
+      "valid": true,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 24.0,
+      "unit_price": 1500.0,
+      "tax_rate": 0.19,
+      "po_total": 42840.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6047",
+      "exists": true,
+      "po_id": "PO-5047",
+      "item_code": "SEC-LIC-01",
+      "qty_received": 24.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8047",
+      "po_id": "PO-5047",
+      "vendor_id": "VEND-1007",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "SEC-LIC-01",
+      "description": "Enterprise Firewall Annual License",
+      "qty": 24.0,
+      "unit_price": 1875.0,
+      "tax_rate": 0.19,
+      "tax_amount": 8550.0,
+      "total": 53550.0,
+      "notes": "Standard processing for order under contract VEND-1007."
+    },
+    "payment": {
+      "payment_id": "PAY-7047",
+      "invoice_id": "INV-8047",
+      "amount_paid": 53550.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2049",
+    "split": "held_out",
+    "vendor_id": "VEND-1008",
+    "vendor_name": "Ironclad Metal Works",
+    "country": "IN",
+    "currency": "INR",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "TAX_ERROR",
+    "evidence_note": "Invoice tax rate (28.000000000000004%) does not match jurisdiction standard (18.0%).",
+    "purchase_order": {
+      "po_id": "PO-5048",
+      "vendor_id": "VEND-1008",
+      "valid": true,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 5.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.18,
+      "po_total": 2360.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6048",
+      "exists": true,
+      "po_id": "PO-5048",
+      "item_code": "CLN-SVC-01",
+      "qty_received": 5.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8048",
+      "po_id": "PO-5048",
+      "vendor_id": "VEND-1008",
+      "is_duplicate": false,
+      "line_no": 1,
+      "item_code": "CLN-SVC-01",
+      "description": "Commercial Facilities Sanitization",
+      "qty": 5.0,
+      "unit_price": 400.0,
+      "tax_rate": 0.28,
+      "tax_amount": 560.0,
+      "total": 2560.0,
+      "notes": "Standard processing for order under contract VEND-1008."
+    },
+    "payment": {
+      "payment_id": "PAY-7048",
+      "invoice_id": "INV-8048",
+      "amount_paid": 2560.0,
+      "status": "SETTLED"
+    }
+  },
+  {
+    "case_id": "CASE-2050",
+    "split": "held_out",
+    "vendor_id": "VEND-1009",
+    "vendor_name": "Jupiter Software Labs",
+    "country": "GB",
+    "currency": "GBP",
+    "ground_truth_discrepancy": true,
+    "discrepancy_type": "DUPLICATE_INVOICE",
+    "evidence_note": "Duplicate invoice detected: matching invoice ID INV-8049 already exists in payment ledger.",
+    "purchase_order": {
+      "po_id": "PO-5049",
+      "vendor_id": "VEND-1009",
+      "valid": true,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 29.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "po_total": 76560.0
+    },
+    "goods_receipt": {
+      "grn_id": "GRN-6049",
+      "exists": true,
+      "po_id": "PO-5049",
+      "item_code": "MKT-ADV-01",
+      "qty_received": 29.0
+    },
+    "invoice": {
+      "invoice_id": "INV-8049",
+      "po_id": "PO-5049",
+      "vendor_id": "VEND-1009",
+      "is_duplicate": true,
+      "line_no": 1,
+      "item_code": "MKT-ADV-01",
+      "description": "Digital Ad Placement Campaign",
+      "qty": 29.0,
+      "unit_price": 2200.0,
+      "tax_rate": 0.2,
+      "tax_amount": 12760.0,
+      "total": 76560.0,
+      "notes": "Standard processing for order under contract VEND-1009."
+    },
+    "payment": {
+      "payment_id": "PAY-7049",
+      "invoice_id": "INV-8049",
+      "amount_paid": 76560.0,
+      "status": "SETTLED"
+    }
+  }
+]

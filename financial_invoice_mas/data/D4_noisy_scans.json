@@ -1,0 +1,107 @@
+[
+  {
+    "case_id": "D4-NOISY-CASE-2001",
+    "base_case_id": "CASE-2001",
+    "distortion": "blur_gaussian",
+    "ocr_confidence_estimate": 0.8,
+    "simulated_ocr_text": "[OCR Output with blur_gaussian] Inv: INV-8000 | PO: PO-5000 | Qty: 16.0 | Total: 4320.03"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2002",
+    "base_case_id": "CASE-2002",
+    "distortion": "skew_angle_3deg",
+    "ocr_confidence_estimate": 0.81,
+    "simulated_ocr_text": "[OCR Output with skew_angle_3deg] Inv: INV-8001 | PO: PO-5001 | Qty: 21.0 | Total: 2998.83"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2003",
+    "base_case_id": "CASE-2003",
+    "distortion": "salt_pepper_noise",
+    "ocr_confidence_estimate": 0.79,
+    "simulated_ocr_text": "[OCR Output with salt_pepper_noise] Inv: INV-8002 | PO: PO-5002 | Qty: 22.0 | Total: 4742.89"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2004",
+    "base_case_id": "CASE-2004",
+    "distortion": "low_contrast",
+    "ocr_confidence_estimate": 0.71,
+    "simulated_ocr_text": "[OCR Output with low_contrast] Inv: INV-8003 | PO: PO-5003 | Qty: 5.0 | Total: 2700.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2005",
+    "base_case_id": "CASE-2005",
+    "distortion": "ocr_character_drop",
+    "ocr_confidence_estimate": 0.7,
+    "simulated_ocr_text": "[OCR Output with ocr_character_drop] Inv: INV-8004 | PO: PO-5004 | Qty: 27.0 | Total: 9417.6"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2006",
+    "base_case_id": "CASE-2006",
+    "distortion": "blur_gaussian",
+    "ocr_confidence_estimate": 0.8,
+    "simulated_ocr_text": "[OCR Output with blur_gaussian] Inv: INV-8005 | PO: PO-5005 | Qty: 13.0 | Total: 8580.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2007",
+    "base_case_id": "CASE-2007",
+    "distortion": "skew_angle_3deg",
+    "ocr_confidence_estimate": 0.8,
+    "simulated_ocr_text": "[OCR Output with skew_angle_3deg] Inv: INV-8006 | PO: PO-5006 | Qty: 12.0 | Total: 1101.6"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2008",
+    "base_case_id": "CASE-2008",
+    "distortion": "salt_pepper_noise",
+    "ocr_confidence_estimate": 0.75,
+    "simulated_ocr_text": "[OCR Output with salt_pepper_noise] Inv: INV-8007 | PO: PO-5007 | Qty: 14.0 | Total: 24990.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2009",
+    "base_case_id": "CASE-2009",
+    "distortion": "low_contrast",
+    "ocr_confidence_estimate": 0.7,
+    "simulated_ocr_text": "[OCR Output with low_contrast] Inv: INV-8008 | PO: PO-5008 | Qty: 7.0 | Total: 3304.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2010",
+    "base_case_id": "CASE-2010",
+    "distortion": "ocr_character_drop",
+    "ocr_confidence_estimate": 0.68,
+    "simulated_ocr_text": "[OCR Output with ocr_character_drop] Inv: INV-8009 | PO: PO-5009 | Qty: 17.0 | Total: 44880.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2011",
+    "base_case_id": "CASE-2011",
+    "distortion": "blur_gaussian",
+    "ocr_confidence_estimate": 0.78,
+    "simulated_ocr_text": "[OCR Output with blur_gaussian] Inv: INV-8010 | PO: PO-5010 | Qty: 26.0 | Total: 7085.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2012",
+    "base_case_id": "CASE-2012",
+    "distortion": "skew_angle_3deg",
+    "ocr_confidence_estimate": 0.74,
+    "simulated_ocr_text": "[OCR Output with skew_angle_3deg] Inv: INV-8011 | PO: PO-5011 | Qty: 28.0 | Total: 3696.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2013",
+    "base_case_id": "CASE-2013",
+    "distortion": "salt_pepper_noise",
+    "ocr_confidence_estimate": 0.72,
+    "simulated_ocr_text": "[OCR Output with salt_pepper_noise] Inv: INV-8012 | PO: PO-5012 | Qty: 15.0 | Total: 2916.0"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2014",
+    "base_case_id": "CASE-2014",
+    "distortion": "low_contrast",
+    "ocr_confidence_estimate": 0.78,
+    "simulated_ocr_text": "[OCR Output with low_contrast] Inv: INV-8013 | PO: PO-5013 | Qty: 7.0 | Total: 3748.5"
+  },
+  {
+    "case_id": "D4-NOISY-CASE-2015",
+    "base_case_id": "CASE-2015",
+    "distortion": "ocr_character_drop",
+    "ocr_confidence_estimate": 0.67,
+    "simulated_ocr_text": "[OCR Output with ocr_character_drop] Inv: INV-8014 | PO: PO-5014 | Qty: 22.0 | Total: 8307.2"
+  }
+]

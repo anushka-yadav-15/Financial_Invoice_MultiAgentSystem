@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "regime": "Financial AP Reconciliation",
+  "prompts": [
+    {
+      "id": "PRM-COT-01",
+      "name": "cot_structured",
+      "strategy": "Chain of Thought with Fixed Check Sequence",
+      "description": "Systematic step-by-step 3-way and 4-way matching through PO validity, duplicate checks, GRN, quantity, price, tax, and payments with contract clause retrieval prior to mismatch.",
+      "template": "Analyze the invoice against PO, GRN, and payment records step-by-step in the exact sequence: 1. PO Validity, 2. Duplicate Detection, 3. GRN Receipt, 4. Quantity Matching, 5. Unit Price Variance & Contract Tolerance, 6. Tax Calculation & Jurisdiction Rules, 7. Payment Matching. If a mismatch is identified, retrieve and cite the governing contract clause or tax rule before deciding MISMATCH. Produce a structured Pydantic-compliant output."
+    },
+    {
+      "id": "PRM-REACT-02",
+      "name": "react_stepwise",
+      "strategy": "ReAct (Reasoning and Acting)",
+      "description": "Interleaved Thought, Action, and Observation loop dynamically calling MCP tools and evaluating observations until resolution.",
+      "template": "Thought: Examine extracted line items against available references.\nAction: Call appropriate MCP tool.\nObservation: Evaluate tool return.\nRepeat until all lines are verified or a contract tolerance rule resolves the discrepancy."
+    },
+    {
+      "id": "PRM-ZERO-03",
+      "name": "zero_shot_direct",
+      "strategy": "Zero-Shot Direct Evaluation",
+      "description": "Direct matching evaluation without chain of thought reasoning steps, testing baseline model intuition against formal rules.",
+      "template": "Compare the provided invoice items directly to the PO and GRN values. Output MATCH if identical within 0.05 tolerance, otherwise output MISMATCH with the discrepancy type."
+    },
+    {
+      "id": "PRM-COT-FREE-04",
+      "name": "cot_free_text",
+      "strategy": "Chain of Thought Natural Language Prose",
+      "description": "Provides natural language explanations suitable for auditing without strict JSON schema rigidity.",
+      "template": "Review the invoice line items and write an auditor's narrative explaining whether the invoice is approved or held. State the document names, line numbers, and contractual justifications in natural prose."
+    },
+    {
+      "id": "PRM-COMPL-05",
+      "name": "strict_compliance",
+      "strategy": "Strict Regulatory Compliance",
+      "description": "High-scrutiny prompt prioritizing tax authority compliance (GST/VAT) and anti-fraud duplicate checks.",
+      "template": "Apply maximum compliance scrutiny. Check tax identification numbers, statutory tax brackets, and duplicate hashes across all past payments. Flag any deviation exceeding 0.00 currency units unless explicit statutory exemption is cited."
+    },
+    {
+      "id": "PRM-FAST-06",
+      "name": "fast_heuristic",
+      "strategy": "Heuristic Speed-Optimized",
+      "description": "Lightweight prompt checking only gross total and vendor risk score for rapid queue sorting.",
+      "template": "Perform rapid header-level reconciliation. Compare total billed against PO total. If variance is zero and vendor risk is LOW, clear for payment."
+    }
+  ]
+}
+

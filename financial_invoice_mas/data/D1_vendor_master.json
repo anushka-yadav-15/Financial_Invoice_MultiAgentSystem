@@ -1,0 +1,402 @@
+[
+  {
+    "vendor_id": "VEND-1000",
+    "name": "Apex Cloud Services",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-US-216739",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1001",
+    "name": "BluePeak Logistics",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-DE-877572",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1002",
+    "name": "Crestview Technologies",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-IN-356787",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1003",
+    "name": "Delta Supplies Corp",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-GB-246316",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1004",
+    "name": "Epsilon Heavy Industries",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-SG-207473",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1005",
+    "name": "Falcon Security Solutions",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-JP-876646",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1006",
+    "name": "Global Office Products",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-US-191161",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1007",
+    "name": "Horizon Networks",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-DE-542417",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1008",
+    "name": "Ironclad Metal Works",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-IN-131244",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1009",
+    "name": "Jupiter Software Labs",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-GB-329258",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1010",
+    "name": "Keystone Facilities",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-SG-629903",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1011",
+    "name": "Lighthouse Shipping",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-JP-127824",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1012",
+    "name": "Meridian Electronics",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-US-308496",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1013",
+    "name": "Nexus Media Agency",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-DE-781453",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1014",
+    "name": "OmniTech Hardware",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-IN-671412",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1015",
+    "name": "Pacific Rim Logistics",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-GB-331148",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1016",
+    "name": "Quantum Data Systems",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-SG-717889",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1017",
+    "name": "Redwood Paper Co",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-JP-948749",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1018",
+    "name": "Summit Telecom",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-US-895667",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1019",
+    "name": "Titan Machinery",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-DE-832052",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1020",
+    "name": "UltraClean Services",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-IN-456778",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1021",
+    "name": "Vanguard Cybersecurity",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-GB-263032",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1022",
+    "name": "Western Steel Works",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-SG-900581",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1023",
+    "name": "Xenon Cloud Hosting",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-JP-207175",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1024",
+    "name": "Yellowstone Industrial",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-US-498382",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1025",
+    "name": "Zenith Office Automation",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-DE-476417",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1026",
+    "name": "Alpha Freight Direct",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-IN-733052",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1027",
+    "name": "Beta Consulting Group",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-GB-946335",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1028",
+    "name": "Gamma Raw Materials",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-SG-865179",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1029",
+    "name": "Sigma Power Systems",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-JP-662275",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1030",
+    "name": "Omega Facilities Inc",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-US-496922",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1031",
+    "name": "Prism Digital Marketing",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-DE-678856",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1032",
+    "name": "Starlight Software",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-IN-969693",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1033",
+    "name": "Borealis Energy",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-GB-748564",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1034",
+    "name": "Cascade Component Supply",
+    "country": "SG",
+    "currency": "SGD",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-SG-705397",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1035",
+    "name": "Frontier Data Corp",
+    "country": "JP",
+    "currency": "JPY",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-JP-838797",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  },
+  {
+    "vendor_id": "VEND-1036",
+    "name": "Pinnacle Manufacturing",
+    "country": "US",
+    "currency": "USD",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-US-148050",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1037",
+    "name": "Aegis Network Security",
+    "country": "DE",
+    "currency": "EUR",
+    "payment_terms_days": 60,
+    "tax_id": "TAX-DE-338968",
+    "risk_profile": "LOW",
+    "historical_error_rate": 0.03
+  },
+  {
+    "vendor_id": "VEND-1038",
+    "name": "Vortex Distribution",
+    "country": "IN",
+    "currency": "INR",
+    "payment_terms_days": 45,
+    "tax_id": "TAX-IN-183667",
+    "risk_profile": "MEDIUM",
+    "historical_error_rate": 0.12
+  },
+  {
+    "vendor_id": "VEND-1039",
+    "name": "Solstice Enterprise Ltd",
+    "country": "GB",
+    "currency": "GBP",
+    "payment_terms_days": 30,
+    "tax_id": "TAX-GB-205907",
+    "risk_profile": "HIGH",
+    "historical_error_rate": 0.35
+  }
+]

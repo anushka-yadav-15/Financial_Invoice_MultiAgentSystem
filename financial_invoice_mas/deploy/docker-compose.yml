@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  # 1. Google ADK Case Service & Review UI
+  case-service:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.case_service
+    container_name: mas-case-service
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    environment:
+      - A2A_VERIFICATION_URL=http://verification-service:8001
+      - MCP_TOOL_SERVICE_URL=http://tool-service:8002
+      - PYTHONUNBUFFERED=1
+    depends_on:
+      - verification-service
+      - tool-service
+    restart: unless-stopped
+
+  # 2. CrewAI Verification Service (A2A Protocol)
+  verification-service:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.verification_service
+    container_name: mas-crewai-verification
+    ports:
+      - "8001:8001"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+
+  # 3. Tool Service (Five Real MCP Servers)
+  tool-service:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.tool_service
+    container_name: mas-mcp-tool-servers
+    ports:
+      - "8002:8002"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+

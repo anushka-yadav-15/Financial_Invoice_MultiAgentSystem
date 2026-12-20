@@ -1,0 +1,660 @@
+[
+  {
+    "doc_id": "KB-CTR-VEND-1000",
+    "vendor_id": "VEND-1000",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Apex Cloud Services (VEND-1000): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1000",
+    "vendor_id": "VEND-1000",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1001",
+    "vendor_id": "VEND-1001",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for BluePeak Logistics (VEND-1001): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1001",
+    "vendor_id": "VEND-1001",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1002",
+    "vendor_id": "VEND-1002",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Crestview Technologies (VEND-1002): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1002",
+    "vendor_id": "VEND-1002",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1003",
+    "vendor_id": "VEND-1003",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Delta Supplies Corp (VEND-1003): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1003",
+    "vendor_id": "VEND-1003",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1004",
+    "vendor_id": "VEND-1004",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Epsilon Heavy Industries (VEND-1004): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1004",
+    "vendor_id": "VEND-1004",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1005",
+    "vendor_id": "VEND-1005",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Falcon Security Solutions (VEND-1005): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1005",
+    "vendor_id": "VEND-1005",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1006",
+    "vendor_id": "VEND-1006",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Global Office Products (VEND-1006): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1006",
+    "vendor_id": "VEND-1006",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1007",
+    "vendor_id": "VEND-1007",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Horizon Networks (VEND-1007): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1007",
+    "vendor_id": "VEND-1007",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1008",
+    "vendor_id": "VEND-1008",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Ironclad Metal Works (VEND-1008): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1008",
+    "vendor_id": "VEND-1008",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1009",
+    "vendor_id": "VEND-1009",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Jupiter Software Labs (VEND-1009): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1009",
+    "vendor_id": "VEND-1009",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1010",
+    "vendor_id": "VEND-1010",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Keystone Facilities (VEND-1010): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1010",
+    "vendor_id": "VEND-1010",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1011",
+    "vendor_id": "VEND-1011",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Lighthouse Shipping (VEND-1011): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1011",
+    "vendor_id": "VEND-1011",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1012",
+    "vendor_id": "VEND-1012",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Meridian Electronics (VEND-1012): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1012",
+    "vendor_id": "VEND-1012",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1013",
+    "vendor_id": "VEND-1013",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Nexus Media Agency (VEND-1013): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1013",
+    "vendor_id": "VEND-1013",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1014",
+    "vendor_id": "VEND-1014",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for OmniTech Hardware (VEND-1014): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1014",
+    "vendor_id": "VEND-1014",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1015",
+    "vendor_id": "VEND-1015",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Pacific Rim Logistics (VEND-1015): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1015",
+    "vendor_id": "VEND-1015",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1016",
+    "vendor_id": "VEND-1016",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Quantum Data Systems (VEND-1016): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1016",
+    "vendor_id": "VEND-1016",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1017",
+    "vendor_id": "VEND-1017",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Redwood Paper Co (VEND-1017): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1017",
+    "vendor_id": "VEND-1017",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1018",
+    "vendor_id": "VEND-1018",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Summit Telecom (VEND-1018): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1018",
+    "vendor_id": "VEND-1018",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1019",
+    "vendor_id": "VEND-1019",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Titan Machinery (VEND-1019): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1019",
+    "vendor_id": "VEND-1019",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1020",
+    "vendor_id": "VEND-1020",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for UltraClean Services (VEND-1020): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1020",
+    "vendor_id": "VEND-1020",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1021",
+    "vendor_id": "VEND-1021",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Vanguard Cybersecurity (VEND-1021): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1021",
+    "vendor_id": "VEND-1021",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1022",
+    "vendor_id": "VEND-1022",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Western Steel Works (VEND-1022): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1022",
+    "vendor_id": "VEND-1022",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1023",
+    "vendor_id": "VEND-1023",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Xenon Cloud Hosting (VEND-1023): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1023",
+    "vendor_id": "VEND-1023",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1024",
+    "vendor_id": "VEND-1024",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Yellowstone Industrial (VEND-1024): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1024",
+    "vendor_id": "VEND-1024",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1025",
+    "vendor_id": "VEND-1025",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Zenith Office Automation (VEND-1025): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1025",
+    "vendor_id": "VEND-1025",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1026",
+    "vendor_id": "VEND-1026",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Alpha Freight Direct (VEND-1026): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1026",
+    "vendor_id": "VEND-1026",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1027",
+    "vendor_id": "VEND-1027",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Beta Consulting Group (VEND-1027): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1027",
+    "vendor_id": "VEND-1027",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1028",
+    "vendor_id": "VEND-1028",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Gamma Raw Materials (VEND-1028): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1028",
+    "vendor_id": "VEND-1028",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1029",
+    "vendor_id": "VEND-1029",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Sigma Power Systems (VEND-1029): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1029",
+    "vendor_id": "VEND-1029",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1030",
+    "vendor_id": "VEND-1030",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Omega Facilities Inc (VEND-1030): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1030",
+    "vendor_id": "VEND-1030",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1031",
+    "vendor_id": "VEND-1031",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Prism Digital Marketing (VEND-1031): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1031",
+    "vendor_id": "VEND-1031",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1032",
+    "vendor_id": "VEND-1032",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Starlight Software (VEND-1032): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1032",
+    "vendor_id": "VEND-1032",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1033",
+    "vendor_id": "VEND-1033",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Borealis Energy (VEND-1033): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1033",
+    "vendor_id": "VEND-1033",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1034",
+    "vendor_id": "VEND-1034",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Cascade Component Supply (VEND-1034): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1034",
+    "vendor_id": "VEND-1034",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1035",
+    "vendor_id": "VEND-1035",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Frontier Data Corp (VEND-1035): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1035",
+    "vendor_id": "VEND-1035",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1036",
+    "vendor_id": "VEND-1036",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Pinnacle Manufacturing (VEND-1036): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1036",
+    "vendor_id": "VEND-1036",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1037",
+    "vendor_id": "VEND-1037",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Aegis Network Security (VEND-1037): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 60 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1037",
+    "vendor_id": "VEND-1037",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1038",
+    "vendor_id": "VEND-1038",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Vortex Distribution (VEND-1038): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 45 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1038",
+    "vendor_id": "VEND-1038",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-CTR-VEND-1039",
+    "vendor_id": "VEND-1039",
+    "clause_type": "PRICE_TOLERANCE",
+    "text": "Master Services Agreement Section 4.2 for Solstice Enterprise Ltd (VEND-1039): Unit prices for catalog items are guaranteed for 12 months. A variance of up to 2.0% due to raw material indexation is permitted without penalty. Payment terms: Net 30 days.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-PAY-VEND-1039",
+    "vendor_id": "VEND-1039",
+    "clause_type": "PAYMENT_TERMS",
+    "text": "Contract Clause 8.1: Invoices shall be submitted within 15 days of GRN completion. Invoices without matching Goods Receipt Notes shall be placed on hold until verification is completed.",
+    "effective_date": "2025-01-01"
+  },
+  {
+    "doc_id": "KB-TAX-IN-01",
+    "vendor_id": "ALL",
+    "clause_type": "TAX_RULE",
+    "text": "Under India GST Act Section 9: Standard supply of goods is taxed at 18% unless exempted under Schedule II. Invoices billing higher tax rates must be rejected for credit reconciliation.",
+    "effective_date": "2024-04-01"
+  },
+  {
+    "doc_id": "KB-TAX-DE-01",
+    "vendor_id": "ALL",
+    "clause_type": "TAX_RULE",
+    "text": "German Umsatzsteuergesetz (UStG) \u00a7 12: Standard VAT rate is 19%. Line items must correctly calculate 19% VAT; discrepancies exceeding 0.05 EUR rounding threshold require credit note.",
+    "effective_date": "2024-01-01"
+  },
+  {
+    "doc_id": "KB-TAX-US-01",
+    "vendor_id": "ALL",
+    "clause_type": "TAX_RULE",
+    "text": "US State Sales and Use Tax Rule: Tangible personal property is subject to 8% combined state/local sales tax unless a valid resale certificate is attached to the PO.",
+    "effective_date": "2024-01-01"
+  },
+  {
+    "doc_id": "KB-TAX-GB-01",
+    "vendor_id": "ALL",
+    "clause_type": "TAX_RULE",
+    "text": "UK HMRC VAT Notice 700: Standard rate is 20%. Any invoice lacking valid VAT registration number or with incorrect tax calculation must not be cleared for input tax relief.",
+    "effective_date": "2024-01-01"
+  },
+  {
+    "doc_id": "KB-PREC-01",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-01: Discrepancy in unit price for IT Cloud Services overturned upon review of signed addendum allowing compute tier upgrade.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-02",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-02: Quantity variance on structural steel confirmed; vendor billed 120 units against 100 received on GRN. Debit note issued.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-03",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-03: Duplicate invoice flagged on identical PO #PO-9023. Second submission voided and blocked in ERP.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-04",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-04: Missing GRN for facility cleaning; confirmed vendor failed to log facility access sheet. Hold maintained until verified.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-05",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-05: Tax rate variance flagged: Vendor charged 28% instead of standard 18%. Revised invoice requested and matched.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-06",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-06: Rounding variance of $0.03 cleared under company tolerance policy ($0.05 threshold).",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-07",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-07: Payment record showed duplicate payment of $4,500. Flag confirmed, refund credited to AP ledger.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-08",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-08: Unregistered PO reference on invoice. Flagged as wrong PO; vendor resubmitted with correct internal requisition.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-09",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-09: Unit price variance of 1.5% cleared under Master Agreement raw material indexation clause.",
+    "effective_date": "2024-06-01"
+  },
+  {
+    "doc_id": "KB-PREC-10",
+    "vendor_id": "ALL",
+    "clause_type": "DISPUTE_PRECEDENT",
+    "text": "Case Prec-10: Shipping fee billed but absent from original PO terms. Held for procurement manager exception approval.",
+    "effective_date": "2024-06-01"
+  }
+]

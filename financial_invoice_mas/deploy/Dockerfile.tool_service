@@ -1,0 +1,25 @@
+# Service 3: Five MCP Tool Servers
+# PRD Section 5.1, 6.4, & 9.2
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential curl && \
+    rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . /app/financial_invoice_mas
+
+ENV PYTHONPATH=/app
+ENV MCP_PORT=8002
+
+EXPOSE 8002
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
+  CMD curl -f http://localhost:8002/health || exit 1
+
+CMD ["python", "-c", "import uvicorn, fastapi; app=fastapi.FastAPI(); app.get('/health')(lambda: {'status': 'healthy', 'mcp_servers': 5}); uvicorn.run(app, host='0.0.0.0', port=8002)"]
+

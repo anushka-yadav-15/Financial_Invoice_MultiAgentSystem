@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "CASE-2002",
+    "decision": "APPROVE_PAYMENT",
+    "clerk_notes": "",
+    "original_verdict": "MATCH",
+    "timestamp": "2026-11-15T08:53:42.824265+00:00",
+    "clerk_id": "CLERK-ANUSHKA-01"
+  },
+  {
+    "case_id": "CASE-2002",
+    "decision": "HOLD_FOR_REVIEW",
+    "clerk_notes": "",
+    "original_verdict": "MATCH",
+    "timestamp": "2026-11-15T08:53:46.014896+00:00",
+    "clerk_id": "CLERK-ANUSHKA-01"
+  },
+  {
+    "case_id": "D8-CASE-3034",
+    "decision": "HOLD_FOR_REVIEW",
+    "clerk_notes": "will see it later",
+    "original_verdict": "MISMATCH",
+    "timestamp": "2026-11-25T04:03:15.350940+00:00",
+    "clerk_id": "CLERK-ANUSHKA-01"
+  },
+  {
+    "case_id": "CASE-2004",
+    "decision": "APPROVE_PAYMENT",
+    "clerk_notes": "everything is correct \nso, approve it ",
+    "original_verdict": "MATCH",
+    "timestamp": "2026-11-25T04:36:48.078585+00:00",
+    "clerk_id": "CLERK-ANUSHKA-01"
+  },
+  {
+    "case_id": "D8-CASE-3005",
+    "decision": "HOLD_FOR_REVIEW",
+    "clerk_notes": "dont pass it ",
+    "original_verdict": "MISMATCH",
+    "timestamp": "2026-11-25T06:10:42.040163+00:00",
+    "clerk_id": "CLERK-ANUSHKA-01"
+  }
+]
